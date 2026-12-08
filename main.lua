@@ -162,7 +162,7 @@ end
 
 function love.draw()
 	love.graphics.push()
-	love.graphics.scale(3)
+	love.graphics.scale(1)
 
 	love.graphics.draw(IMG_bg, 0, 0)
 
